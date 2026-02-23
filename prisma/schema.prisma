@@ -1,0 +1,169 @@
+generator client {
+  provider = "prisma-client-js"
+}
+
+datasource db {
+  provider = "sqlite"
+  url      = "file:./dev.db"
+}
+
+// 用户模型
+model User {
+  id            String    @id @default(cuid())
+  email         String    @unique
+  name          String?
+  avatar        String?
+  gender        String?   // male, female, other
+  age           Int?
+  location      String?
+  bio           String?
+  
+  // AI 注册相关
+  personalityProfile PersonalityProfile?
+  
+  // 匹配相关
+  matchesAsUser1 Match[] @relation("User1Matches")
+  matchesAsUser2 Match[] @relation("User2Matches")
+  
+  // 聊天室
+  chatRooms ChatRoomMember[]
+  messages  Message[]
+  
+  // 时间戳
+  createdAt DateTime @default(now())
+  updatedAt DateTime @updatedAt
+}
+
+// 性格档案模型 - AI注册时生成
+model PersonalityProfile {
+  id     String @id @default(cuid())
+  userId String @unique
+  user   User   @relation(fields: [userId], references: [id], onDelete: Cascade)
+  
+  // MBTI 类型
+  mbtiType String? // e.g., "INTJ", "ENFP"
+  
+  // 五大性格特质 (0-100)
+  openness         Int @default(50)
+  conscientiousness Int @default(50)
+  extraversion     Int @default(50)
+  agreeableness    Int @default(50)
+  neuroticism      Int @default(50)
+  
+  // 恋爱相关特质
+  romanticStyle    String? // e.g., "passionate", "stable", "adventurous"
+  loveLanguage     String? // e.g., "words", "acts", "gifts", "time", "touch"
+  
+  // AI 生成的完整性格描述
+  description      String?
+  
+  // 匹配偏好
+  preferredAgeMin  Int @default(18)
+  preferredAgeMax  Int @default(50)
+  preferredGender  String? // male, female, both
+  
+  // AI 对话历史 (JSON 格式存储对话记录)
+  aiChatHistory    String? @default("[]")
+  
+  createdAt DateTime @default(now())
+  updatedAt DateTime @updatedAt
+}
+
+// 匹配模型
+model Match {
+  id String @id @default(cuid())
+  
+  user1Id String
+  user1   User   @relation("User1Matches", fields: [user1Id], references: [id], onDelete: Cascade)
+  
+  user2Id String
+  user2   User   @relation("User2Matches", fields: [user2Id], references: [id], onDelete: Cascade)
+  
+  // 匹配分数 (0-100)
+  compatibilityScore Int @default(0)
+  
+  // AI 推荐理由
+  aiReason String?
+  
+  // 匹配状态
+  status String @default("pending")
+  
+  // 关联的聊天室
+  chatRoom ChatRoom?
+  
+  createdAt DateTime @default(now())
+  updatedAt DateTime @updatedAt
+  
+  @@unique([user1Id, user2Id])
+}
+
+// 匹配状态使用字符串: pending, accepted, rejected, expired
+
+// 聊天室模型
+model ChatRoom {
+  id String @id @default(cuid())
+  
+  // 关联的匹配
+  matchId String @unique
+  match   Match  @relation(fields: [matchId], references: [id], onDelete: Cascade)
+  
+  // 成员
+  members ChatRoomMember[]
+  
+  // 消息
+  messages Message[]
+  
+  // AI 助手配置 (每个聊天室有专属的AI情侣助手)
+  aiAssistantName    String @default("恋爱小助手")
+  aiAssistantAvatar  String?
+  aiPersonality      String? // AI 的性格设定
+  
+  createdAt DateTime @default(now())
+  updatedAt DateTime @updatedAt
+}
+
+// 聊天室成员
+model ChatRoomMember {
+  id String @id @default(cuid())
+  
+  chatRoomId String
+  chatRoom   ChatRoom @relation(fields: [chatRoomId], references: [id], onDelete: Cascade)
+  
+  userId String
+  user   User   @relation(fields: [userId], references: [id], onDelete: Cascade)
+  
+  // 是否在线
+  isOnline Boolean @default(false)
+  
+  // 最后阅读时间
+  lastReadAt DateTime @default(now())
+  
+  createdAt DateTime @default(now())
+  
+  @@unique([chatRoomId, userId])
+}
+
+// 消息模型
+model Message {
+  id String @id @default(cuid())
+  
+  chatRoomId String
+  chatRoom   ChatRoom @relation(fields: [chatRoomId], references: [id], onDelete: Cascade)
+  
+  senderId String?
+  sender   User?    @relation(fields: [senderId], references: [id], onDelete: SetNull)
+  
+  // 消息类型
+  type String @default("text")
+  
+  // 消息内容
+  content String
+  
+  // 如果是AI发送的消息
+  isAiMessage Boolean @default(false)
+  aiName      String?
+  
+  createdAt DateTime @default(now())
+}
+
+// 消息类型使用字符串: text, image, voice, system

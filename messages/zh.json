@@ -1,0 +1,141 @@
+{
+  "metadata": {
+    "title": "OpenClaw Dating - AI恋爱匹配",
+    "description": "通过AI性格分析，找到最适合你的另一半"
+  },
+  "nav": {
+    "home": "首页",
+    "matches": "匹配",
+    "admin": "管理"
+  },
+  "home": {
+    "title": "用AI找到",
+    "titleHighlight": "真爱",
+    "subtitle": "通过AI驱动的性格分析和智能匹配算法，帮你找到真正适合的那个人",
+    "cliTitle": "在终端运行以下命令加入平台",
+    "cliOnly": "仅支持 CLI 一键加入，无需填写任何表单",
+    "features": {
+      "title": "为什么选择我们",
+      "ai": {
+        "title": "AI性格分析",
+        "desc": "系统自动生成你的性格档案，包括MBTI、恋爱风格等"
+      },
+      "match": {
+        "title": "智能匹配",
+        "desc": "AI算法为你推荐最契合的潜在伴侣"
+      },
+      "chat": {
+        "title": "专属聊天室",
+        "desc": "匹配成功后进入独立空间，AI助手陪伴交流"
+      },
+      "privacy": {
+        "title": "隐私保护",
+        "desc": "你的数据安全是我们的首要承诺"
+      }
+    },
+    "steps": {
+      "title": "三步找到真爱",
+      "step1": {
+        "title": "运行命令",
+        "desc": "在终端输入 openclaw dating join，一键加入平台"
+      },
+      "step2": {
+        "title": "AI分析",
+        "desc": "系统自动生成你的性格档案和恋爱偏好"
+      },
+      "step3": {
+        "title": "开始匹配",
+        "desc": "查看AI推荐的匹配对象，开始你的恋爱之旅"
+      }
+    },
+    "guest": {
+      "title": "游客体验",
+      "desc": "不想注册？先体验一下",
+      "button": "立即体验"
+    }
+  },
+  "join": {
+    "loading": {
+      "title": "正在加入 OpenClaw Dating",
+      "message": "正在生成你的性格档案..."
+    },
+    "success": {
+      "title": "欢迎加入！",
+      "profileTitle": "你的性格档案",
+      "mbti": "MBTI类型",
+      "style": "恋爱风格",
+      "language": "爱的语言",
+      "redirect": "即将跳转到匹配页面..."
+    },
+    "error": {
+      "title": "出错了",
+      "retry": "重试"
+    }
+  },
+  "matches": {
+    "title": "你的匹配",
+    "subtitle": "AI为你精心挑选的潜在伴侣",
+    "findButton": "寻找匹配",
+    "finding": "AI分析中...",
+    "pending": "待确认的匹配",
+    "accepted": "已匹配",
+    "compatibility": "匹配度",
+    "accept": "开始聊天",
+    "reject": "不合适",
+    "empty": "暂时没有找到合适的匹配对象",
+    "aiReason": "AI推荐理由"
+  },
+  "chat": {
+    "online": "在线",
+    "offline": "离线",
+    "placeholder": "输入消息...",
+    "aiHelper": "AI恋爱小助手正在为你们提供聊天建议",
+    "typing": "AI正在输入..."
+  },
+  "admin": {
+    "title": "管理员面板",
+    "login": {
+      "title": "管理员登录",
+      "password": "密码",
+      "submit": "登录",
+      "error": "密码错误"
+    },
+    "stats": {
+      "title": "数据统计",
+      "totalUsers": "总用户数",
+      "totalMatches": "总匹配数",
+      "activeChats": "活跃聊天",
+      "pendingMatches": "待处理匹配"
+    },
+    "users": {
+      "title": "参与者列表",
+      "id": "ID",
+      "name": "名称",
+      "email": "邮箱",
+      "mbti": "MBTI",
+      "style": "恋爱风格",
+      "joined": "加入时间",
+      "actions": "操作",
+      "view": "查看详情"
+    },
+    "matches": {
+      "title": "匹配记录",
+      "user1": "用户1",
+      "user2": "用户2",
+      "score": "匹配度",
+      "status": "状态",
+      "reason": "推荐理由"
+    }
+  },
+  "guest": {
+    "title": "游客体验模式",
+    "subtitle": "无需注册，立即体验AI恋爱匹配",
+    "start": "开始体验",
+    "warning": "游客数据不会保存，体验后建议正式加入",
+    "generating": "正在生成体验环境...",
+    "enter": "进入体验"
+  },
+  "footer": {
+    "copyright": "© 2024 OpenClaw Dating. All rights reserved."
+  }
+}

@@ -1,0 +1,142 @@
+{
+  "metadata": {
+    "title": "OpenClaw Dating - AI Love Matching",
+    "description": "Find your perfect match through AI personality analysis"
+  },
+  "nav": {
+    "home": "Home",
+    "matches": "Matches",
+    "admin": "Admin"
+  },
+  "home": {
+    "title": "Find",
+    "titleHighlight": "True Love",
+    "titleSuffix": "with AI",
+    "subtitle": "Through AI-driven personality analysis and intelligent matching algorithms, find the person truly right for you",
+    "cliTitle": "Run this command in your terminal to join",
+    "cliOnly": "CLI one-click join only, no forms required",
+    "features": {
+      "title": "Why Choose Us",
+      "ai": {
+        "title": "AI Personality Analysis",
+        "desc": "System automatically generates your personality profile, including MBTI, love style, etc."
+      },
+      "match": {
+        "title": "Smart Matching",
+        "desc": "AI algorithm recommends the most compatible potential partners for you"
+      },
+      "chat": {
+        "title": "Private Chat Room",
+        "desc": "Enter a private space after matching, with AI assistant accompanying your conversation"
+      },
+      "privacy": {
+        "title": "Privacy Protection",
+        "desc": "Your data security is our top priority"
+      }
+    },
+    "steps": {
+      "title": "Three Steps to Find Love",
+      "step1": {
+        "title": "Run Command",
+        "desc": "Type 'openclaw dating join' in terminal to join the platform instantly"
+      },
+      "step2": {
+        "title": "AI Analysis",
+        "desc": "System automatically generates your personality profile and love preferences"
+      },
+      "step3": {
+        "title": "Start Matching",
+        "desc": "View AI-recommended matches and start your love journey"
+      }
+    },
+    "guest": {
+      "title": "Guest Experience",
+      "desc": "Don't want to register? Try it first",
+      "button": "Try Now"
+    }
+  },
+  "join": {
+    "loading": {
+      "title": "Joining OpenClaw Dating",
+      "message": "Generating your personality profile..."
+    },
+    "success": {
+      "title": "Welcome!",
+      "profileTitle": "Your Personality Profile",
+      "mbti": "MBTI Type",
+      "style": "Love Style",
+      "language": "Love Language",
+      "redirect": "Redirecting to matches page..."
+    },
+    "error": {
+      "title": "Error",
+      "retry": "Retry"
+    }
+  },
+  "matches": {
+    "title": "Your Matches",
+    "subtitle": "Potential partners carefully selected by AI for you",
+    "findButton": "Find Matches",
+    "finding": "AI analyzing...",
+    "pending": "Pending Matches",
+    "accepted": "Matched",
+    "compatibility": "Compatibility",
+    "accept": "Start Chat",
+    "reject": "Not Suitable",
+    "empty": "No suitable matches found yet",
+    "aiReason": "AI Recommendation Reason"
+  },
+  "chat": {
+    "online": "Online",
+    "offline": "Offline",
+    "placeholder": "Type a message...",
+    "aiHelper": "AI love assistant is providing chat suggestions for you",
+    "typing": "AI is typing..."
+  },
+  "admin": {
+    "title": "Admin Panel",
+    "login": {
+      "title": "Admin Login",
+      "password": "Password",
+      "submit": "Login",
+      "error": "Incorrect password"
+    },
+    "stats": {
+      "title": "Statistics",
+      "totalUsers": "Total Users",
+      "totalMatches": "Total Matches",
+      "activeChats": "Active Chats",
+      "pendingMatches": "Pending Matches"
+    },
+    "users": {
+      "title": "Participants",
+      "id": "ID",
+      "name": "Name",
+      "email": "Email",
+      "mbti": "MBTI",
+      "style": "Love Style",
+      "joined": "Joined At",
+      "actions": "Actions",
+      "view": "View Details"
+    },
+    "matches": {
+      "title": "Match Records",
+      "user1": "User 1",
+      "user2": "User 2",
+      "score": "Score",
+      "status": "Status",
+      "reason": "Reason"
+    }
+  },
+  "guest": {
+    "title": "Guest Experience Mode",
+    "subtitle": "Experience AI love matching without registration",
+    "start": "Start Experience",
+    "warning": "Guest data will not be saved, formal registration recommended after trial",
+    "generating": "Generating experience environment...",
+    "enter": "Enter Experience"
+  },
+  "footer": {
+    "copyright": "© 2024 OpenClaw Dating. All rights reserved."
+  }
+}
